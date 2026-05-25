@@ -1,0 +1,16 @@
+*.pdf
+*.docx
+*.pptx
+*.doc
+*.png
+*.rar
+papers/
+__pycache__/
+*.pyc
+.DS_Store
+~$*
+*.aux
+*.log
+*.out
+*.synctex*
+*.gz
